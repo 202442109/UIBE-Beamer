@@ -1,0 +1,97 @@
+\documentclass{beamer}
+
+\usetheme{CambridgeUS}
+\usecolortheme{beaver}
+\usefonttheme{professionalfonts}
+\useinnertheme{rounded}
+\useoutertheme{infolines}
+
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\setmainfont{Times New Roman}
+\setsansfont{Times New Roman}
+\setCJKmainfont{方正书宋_GBK}
+
+\usepackage{xcolor}
+\definecolor{myred}{RGB}{163,0,0}
+\setbeamercolor{institute}{fg=myred}
+\setbeamerfont{institute}{series=\bfseries, family=\fontspec{Arial}}
+
+
+% 定义字体家族
+\setCJKfamilyfont{fzhei}{方正黑体_GBK}
+\setCJKfamilyfont{fzkai}{方正楷体_GBK}
+
+% 设置主标题为黑体
+\setbeamerfont{title}{family=\CJKfamily{fzhei}}
+
+% 用自定义家族包裹作者和单位
+\author{{\CJKfamily{fzkai}{\LARGE }作者}}
+\title{中国金融学院Beamer 主题}
+\institute{\ CSBF·UIBE\ }
+\date{2025年9月21日}
+
+\begin{document}
+	
+	% --- 全局水印 ---
+	\usebackgroundtemplate{
+		\begin{tikzpicture}[remember picture,overlay]
+			\node[anchor=south east] at ($(current page.south east)+(2.6cm,1.8cm)$)
+			{
+				\includegraphics[width=0.5\paperwidth]{对外经济贸易大学-logo.pdf}
+			};
+		\end{tikzpicture}
+	}
+	% ---------------
+	
+	\begin{frame}
+		\vspace{1cm}
+		\titlepage
+		\vspace{0.6cm}
+		\centering
+		\raisebox{0.3ex}{\includegraphics[width=0.45\linewidth]{对外经济贸易大学logo.pdf}}
+		\quad \quad
+		\raisebox{1ex}{\includegraphics[width=0.38\linewidth]{中国金融学院logo.pdf}}
+	\end{frame}
+	
+	\section{第一部分}
+	\begin{frame}{标题}
+		
+		\begin{itemize}
+			\item 这是一个测试幻灯片，用于演示中文内容的显示效果。			
+			\item This is a test slide used to demonstrate the display effect of Chinese content.
+		\end{itemize}
+		
+	\end{frame}
+	
+	\section{第二部分}
+	\subsection{2.1}
+	\begin{frame}{标题}
+		\begin{itemize}[<+-| alert@+>] % 一页一页地翻页
+			\item 正文1
+			\item 正文2
+			\item ……
+		\end{itemize}
+	\end{frame}
+	
+	\section{第二部分}
+	\subsection{2.2}
+	\begin{frame}{标题}
+		\begin{itemize}
+			\item 正文1
+			\item 正文2
+			\item ……
+		\end{itemize}
+	\end{frame}
+	
+	\subsection{2.3}
+	\begin{frame}{标题}
+		这是一个测试幻灯片，用于演示中文内容的显示效果。
+		
+		This is a test slide used to demonstrate the display effect of Chinese content.
+	\end{frame}
+	
+\end{document}
